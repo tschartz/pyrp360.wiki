@@ -7,7 +7,7 @@ To run PyRP360 you'll need
 
 You alsa need to be a member of the dialout group (sudo usermod -a -G dialout your_user)
 
-To launch PyRP360, change to PyRP360 directory and run this command -
+To launch PyRP360, change to PyRP360 directory and run this command :
 python3 pyrp360.py
 
 
