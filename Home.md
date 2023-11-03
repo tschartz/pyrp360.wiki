@@ -42,7 +42,7 @@ RP360 has a 99 presets factory bank and another 99 presets user bank. Both of th
 Once loaded, the current active preset on the device is loaded on screen.
 
 ## UI
-UI is built from a Glade file (pyrp360.glade) and the current active preset is loaded from the device. Each preset FX is built from the presets file (presets.json) containing a description of each FX present on the device with their corresponding unit, min and max values.
+UI is built from a Glade file (pyrp360.glade) and the current active preset is loaded from the device. Each preset FX is then built dynamically on basis of the presets file (presets.json) containing a description of each FX present on the device with their corresponding unit, min and max values.
 A test file (test1.rp360p) can be used to import preset from file.
 
 
